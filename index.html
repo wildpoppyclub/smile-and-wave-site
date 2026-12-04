@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smile &amp; Wave – hear difficult calls, calmly</title>
-<meta name="description" content="Smile & Wave re-voices the other side of your call in calm, polite language, in real time. Free hobby app for Windows.">
+<meta name="description" content="Smile & Wave re-voices the other side of your call in calm, polite language, in real time. Free hobby app for Windows, Mac and Linux.">
 <style>
   :root { --ink:#1d2430; --muted:#5b6472; --accent:#2f7d6d; --accent-dark:#235f53; --bg:#fbfaf7; --card:#ffffff; --line:#e6e2d9; }
   * { box-sizing:border-box; }
@@ -14,19 +14,26 @@
   header .wave { font-size:3rem; line-height:1; }
   h1 { font-size:2.4rem; margin:.5rem 0 .25rem; letter-spacing:-.02em; }
   .tagline { font-size:1.2rem; color:var(--muted); margin:0 auto 2rem; max-width:34rem; }
-  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:.9rem 1.6rem; border-radius:.6rem; font-size:1.05rem; }
+  .downloads { display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:.85rem 1.4rem; border-radius:.6rem; font-size:1.05rem; }
   .btn:hover { background:var(--accent-dark); }
+  .btn.alt { background:var(--card); color:var(--accent-dark); border:2px solid var(--accent); }
+  .btn.alt:hover { background:#eef6f3; }
   .small { font-size:.9rem; color:var(--muted); }
   section { padding:1.75rem 0; border-top:1px solid var(--line); }
   h2 { font-size:1.35rem; margin:0 0 .75rem; }
+  h3 { font-size:1.05rem; margin:1.25rem 0 .4rem; }
   ul, ol { padding-left:1.3rem; }
   li { margin:.35rem 0; }
-  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:.5rem; overflow:hidden; font-size:.95rem; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); font-size:.95rem; }
   th, td { text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; }
   th { background:#f3f1ec; }
+  .story { background:var(--card); border-left:4px solid var(--accent); padding:1rem 1.25rem; border-radius:0 .5rem .5rem 0; }
+  .story p { margin:.6rem 0; }
   .note { background:#fff8e6; border:1px solid #f0dfb0; border-radius:.5rem; padding:.9rem 1rem; }
   footer { padding:2rem 0 3rem; border-top:1px solid var(--line); font-size:.9rem; color:var(--muted); }
   a { color:var(--accent-dark); }
+  code { background:#f0eee8; padding:0 .3em; border-radius:3px; font-size:.88em; word-break:break-all; }
   kbd { background:#eee; border:1px solid #ccc; border-radius:3px; padding:0 .3em; font-size:.85em; }
 </style>
 </head>
@@ -36,31 +43,69 @@
 <header>
   <div class="wave" aria-hidden="true">🙂👋</div>
   <h1>Smile &amp; Wave</h1>
-  <p class="tagline">Hear the substance of a difficult call without the shouting. Smile &amp; Wave re-voices the other side of your call in calm, polite language, in real time.</p>
-  <a class="btn" href="https://github.com/wildpoppyclub/smile-and-wave-site/releases/latest/download/Smile-and-Wave-Setup-1.4.0.exe">Download for Windows</a>
-  <p class="small">Version 1.4.0 · Windows 10 and 11 · about 110 MB · free for personal, non-commercial use</p>
+  <p class="tagline">Hear the substance of a difficult call without the attitude. Smile &amp; Wave re-voices the other side of your call in calm, polite language, in real time.</p>
+  <div class="downloads">
+    <a class="btn" href="https://github.com/wildpoppyclub/smile-and-wave-site/releases/latest/download/Smile-and-Wave-Setup-1.4.0.exe">Windows</a>
+    <a class="btn alt" href="https://github.com/wildpoppyclub/smile-and-wave-site/releases/latest/download/Smile-and-Wave-1.4.0-mac-universal.dmg">Mac</a>
+    <a class="btn alt" href="https://github.com/wildpoppyclub/smile-and-wave-site/releases/latest/download/Smile-and-Wave-1.4.0-linux-x86_64.AppImage">Linux</a>
+  </div>
+  <p class="small">Version 1.4.0 · Windows 10/11, macOS (Intel and Apple Silicon), Linux (64-bit AppImage) · free for personal, non-commercial use</p>
+  <p class="small">Prefer the Chrome extension, or want to read or build the code yourself? It's all on <a href="https://github.com/wildpoppyclub/Smile-and-wave">GitHub</a>.</p>
 </header>
+
+<section>
+  <h2>Why I built it</h2>
+  <div class="story">
+    <p>I had a meeting with a potential client who was a massive asshole.</p>
+    <p>I'm lucky enough to pick and choose my meetings and who I work with, but many people are not. So I built Smile &amp; Wave.</p>
+    <p>Smile &amp; Wave is a desktop app and Chrome extension that detects tone and language and filters it, so what you hear is polite and constructive, in real time.</p>
+    <p>If you're a remote worker diligently looking for new work while holding down an awful job, why should your colleagues' personal problems ruin your day?</p>
+    <p>This might be controversial to some folks, but really, who cares about building rapport with some Karen when you already have a foot out the door?</p>
+    <p>Imagine meetings being friendly, constructive and respectful. Imagine zero emotional cost to babysitting gigantic egos.</p>
+    <p>Reality is so simulated already, may as well make the most of it. Black Mirror has well and truly beaten me to this.</p>
+  </div>
+</section>
 
 <section>
   <h2>What it does</h2>
   <ul>
     <li><strong>Calms the call down.</strong> It listens to the other person and plays you a calm, polite version of what they said: same requests, deadlines, numbers and consequences, minus the insults, swearing and sarcasm.</li>
-    <li><strong>Works with any call app:</strong> Zoom, Teams, Slack huddles, WhatsApp, a softphone, anything on your PC.</li>
+    <li><strong>Works with any call app:</strong> Zoom, Teams, Slack huddles, WhatsApp, a softphone, anything on your computer.</li>
     <li><strong>Shows live captions</strong> in a small window above your call, with a mood meter so you still know when things are heated. The original wording is one click away if you need it.</li>
     <li><strong>Takes notes for you.</strong> Optionally writes the call into a Google Doc as it happens, with a running summary, decisions and action items.</li>
   </ul>
 </section>
 
 <section>
-  <h2>Get started</h2>
+  <h2>Install it</h2>
+
+  <h3>Windows</h3>
+  <p>Run <strong>Smile-and-Wave-Setup-1.4.0.exe</strong>. It installs in a few seconds, with no admin password, and opens the app. If Windows says <em>Windows protected your PC</em>, click <strong>More info</strong> ▸ <strong>Run anyway</strong> (this hobby app isn't signed with a paid certificate). Smile &amp; Wave installs the virtual audio cable it needs for you.</p>
+
+  <h3>Mac</h3>
   <ol>
-    <li><strong>Download and run the installer.</strong> It installs in a few seconds, with no admin password, and opens the app.<br>
-      <span class="small">Windows may say <em>Windows protected your PC</em>, because this hobby app isn't signed with a paid certificate. Click <strong>More info</strong> ▸ <strong>Run anyway</strong>.</span></li>
-    <li><strong>Add your keys</strong> in the checklist at the top of the app (see below).</li>
-    <li><strong>Click <em>Connect Zoom, Teams &amp; Google</em>.</strong> The app installs the virtual audio cable it listens through (click <strong>Yes</strong> when Windows asks) and, if you want live notes, asks you to sign in with Google.</li>
-    <li><strong>In your call app, set the speaker to <em>CABLE Input</em></strong> (Zoom: Settings ▸ Audio; Teams: Settings ▸ Devices). Leave your microphone as it is.</li>
-    <li><strong>Put on headphones</strong> and press <strong>Start listening</strong> (or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>).</li>
+    <li>Open the <strong>.dmg</strong> and drag Smile &amp; Wave into <strong>Applications</strong>.</li>
+    <li>The first time, macOS will refuse to open it because it's from an unidentified developer. Go to <strong>System Settings ▸ Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</li>
+    <li>Allow microphone access when asked (macOS counts the virtual cable as a microphone).</li>
+    <li>Install the free virtual audio cable <a href="https://existential.audio/blackhole/">BlackHole 2ch</a>.</li>
   </ol>
+
+  <h3>Linux</h3>
+  <ol>
+    <li>Make the AppImage executable and run it: <code>chmod +x Smile-and-Wave-1.4.0-linux-x86_64.AppImage</code> then double-click it.</li>
+    <li>Create a virtual cable: <code>pactl load-module module-null-sink sink_name=virtual_cable sink_properties=device.description=Virtual_Cable</code></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Set it up</h2>
+  <ol>
+    <li><strong>Add your keys</strong> in the checklist at the top of the app (see below).</li>
+    <li><strong>Click <em>Connect Zoom, Teams &amp; Google</em>.</strong> On Windows it installs the virtual cable (click <strong>Yes</strong> when asked). If you want live notes, it asks you to sign in with Google.</li>
+    <li><strong>In your call app, set the speaker to the cable:</strong> <em>CABLE Input</em> on Windows, <em>BlackHole 2ch</em> on a Mac, <em>Virtual_Cable</em> on Linux (Zoom: Settings ▸ Audio; Teams: Settings ▸ Devices). Leave your microphone as it is.</li>
+    <li><strong>On each call, put on headphones</strong> and press <strong>Start listening</strong> (or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>; <kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> on a Mac).</li>
+  </ol>
+  <p class="small">Once your call app plays into the cable, you'll only hear calls while Smile &amp; Wave is listening. Start it before you join, or switch the speaker back when you don't want it.</p>
 </section>
 
 <section>
@@ -78,22 +123,23 @@
   <h2>Before you use it</h2>
   <div class="note">
     <p style="margin-top:0"><strong>Recording a call may need everyone's consent.</strong> Depending on where you and the other people are, transcribing a call can require their permission. Check what applies to you before using it.</p>
+    <p><strong>Careful who you share call notes with.</strong> If you share the Google Doc, share it with named people only, never with the person you're filtering, and leave <em>Include the original wording</em> off.</p>
     <p style="margin-bottom:0">While it's running, call audio is sent to Deepgram, and the text to Claude and your chosen voice service. See the <a href="privacy.html">privacy policy</a>.</p>
   </div>
 </section>
 
 <section>
   <h2>Updates</h2>
-  <p>New versions will be posted on this page. To update, download and run the new installer over the old one. Your keys and settings stay.</p>
+  <p>New versions will be posted on this page. To update, download and install the new version over the old one. Your keys and settings stay.</p>
 </section>
 
 <section>
   <h2>A hobby project, as is</h2>
-  <p>Smile &amp; Wave is a free hobby app made by one person. It isn't a company product, there's no support, and it comes with no warranty. You use it at your own risk. To the fullest extent the law allows, the author isn't liable for any loss, damage or data loss from using it. It's for personal, non-commercial use only: please don't use it for business or resell it.</p>
+  <p>Smile &amp; Wave is a free hobby app made by one person. It isn't a company product, there's no support, and it comes with no warranty. You use it at your own risk. To the fullest extent the law allows, the author isn't liable for any loss, damage or data loss from using it. It's for personal, non-commercial use only, under the <a href="https://github.com/wildpoppyclub/Smile-and-wave/blob/HEAD/LICENSE.md">PolyForm Noncommercial License</a>. Using it in a business, or building it into a paid product, needs the author's permission.</p>
 </section>
 
 <footer>
-  <a href="privacy.html">Privacy policy</a> · Smile &amp; Wave is not affiliated with Zoom, Microsoft, Google, Deepgram, Anthropic or ElevenLabs. VB-CABLE is made by <a href="https://vb-audio.com/Cable/">VB-Audio Software</a> and is donationware.
+  <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/wildpoppyclub/Smile-and-wave">Source code on GitHub</a> · Smile &amp; Wave is not affiliated with Zoom, Microsoft, Google, Deepgram, Anthropic or ElevenLabs. VB-CABLE is made by <a href="https://vb-audio.com/Cable/">VB-Audio Software</a> and is donationware. BlackHole is made by Existential Audio.
 </footer>
 
 </div>
